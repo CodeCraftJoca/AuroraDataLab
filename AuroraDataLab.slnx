@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/NewFolder1/" />
+  <Folder Name="/src/" />
+  <Folder Name="/src/APIs/">
+    <Project Path="src/AuroraDataLab.API/AuroraDataLab.API.csproj" />
+  </Folder>
+  <Folder Name="/src/Workers/">
+    <Project Path="src/AuroraDataLab.CsvIngest.Worker/AuroraDataLab.CsvIngest.Worker.csproj" Id="4e8adcbf-b935-4e50-a765-62db8ae4982a" />
+  </Folder>
+</Solution>
